@@ -1,10 +1,14 @@
 <p align="center"><img src="assets/auto-bongo-v2-icon.png" width="180" alt="AUTO BONGO"></p>
 
-# AUTO BONGO 2.1.2
+# AUTO BONGO 2.1.3
 
 Triniidadii Productions
 
-**[Download the latest Windows release](../../releases/latest)**
+**MY APP WON'T WORK recovery update**
+
+**Do not download 2.1.3 if either 2.1.1 or 2.1.2 fixed your app.** This release is for people who still cannot use AUTO BONGO.
+
+**[Download the recovery release](../../releases/latest)**
 
 Auto-Skin Exchanger, Battle Pass Auto-Claim and fresh Studio visuals. Automation runs inside Bongo Cat through its game bridge. No virtual controller fallback or automated Windows keyboard and mouse input.
 
@@ -13,7 +17,7 @@ Shoutout Lukas_Why for suggesting the new auto collection systems. Thank you Bot
 ## Install or update
 
 1. Close Bongo Cat and AUTO BONGO.
-2. Download `AUTO-BONGO-V2.1.2-Windows-x64.zip` and extract it into a new folder.
+2. Download `AUTO-BONGO-V2.1.3-Windows-x64.zip` and extract it into a new folder.
 3. Read `README.txt`, then run `Install AUTO BONGO V2.bat`.
 4. Approve installation and open Bongo Cat and AUTO BONGO.
 
@@ -28,6 +32,10 @@ Studio includes 14 distinct looks, collectible cosmetics, full and compact layou
 The window follows normal Windows taskbar and stacking behavior. Keyboard shortcuts work while AUTO BONGO is focused, leaving other applications' keys available.
 
 Auto-Skin Exchanger keeps one of every skin and protects seasonal, event, collaboration, equipped and favorited items. Two copies supply one eligible spare. The game requires 10 eligible spares of matching quality per exchange. Battle Pass Auto-Claim collects earned rewards from owned passes without purchases. Both controls start off each launch under Inventory & Paw Pass.
+
+After installing 2.1.3, Settings > Repair app downloads the latest verified release and reinstalls the app and bridge, even if you already have the latest version. Close Bongo Cat when the installer asks. Your progress and settings are kept.
+
+Support Triniidadii opens the YouTube channel.
 
 ## Help
 
