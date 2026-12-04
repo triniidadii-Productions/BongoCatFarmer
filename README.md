@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/auto-bongo-v2-icon.png" width="180" alt="AUTO BONGO"></p>
 
-# AUTO BONGO 2.1.0
+# AUTO BONGO 2.1.1
 
 Triniidadii Productions
 
@@ -13,7 +13,7 @@ Shoutout Lukas_Why for suggesting the new auto collection systems. Thank you Bot
 ## Install or update
 
 1. Close Bongo Cat and AUTO BONGO.
-2. Download `AUTO-BONGO-V2.1.0-Windows-x64.zip` and extract it completely.
+2. Download `AUTO-BONGO-V2.1.1-Windows-x64.zip` and extract it into a new folder.
 3. Read `README.txt`, then run `Install AUTO BONGO V2.bat`.
 4. Approve installation and open Bongo Cat and AUTO BONGO.
 
