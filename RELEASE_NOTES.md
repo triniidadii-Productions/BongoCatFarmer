@@ -1,16 +1,34 @@
-# MY APP WON'T WORK
-Emergency recovery update
+# AUTO BONGO 2.2.0
 
-**DO NOT DOWNLOAD THIS if AUTO BONGO started working after either 2.1.1 or 2.1.2.**
+A fresh look and a steadier connection.
 
-This update is for people whose app still will not work, including bridge and installation failures.
+Bongo Cat's December 11 update removed the game bridge again. Install 2.2.0 to reconnect. It was tested against that game build.
 
-Close Bongo Cat and AUTO BONGO. Download the 2.1.3 Windows ZIP, extract it into a new folder, and run Install AUTO BONGO V2.bat. Approve the Windows administrator prompt and follow the installer. Wait for the installation complete message.
+## New
 
-The installer replaces the known AUTO BONGO app and bridge components, and cleans recognized old updater files. Your game saves, AUTO BONGO progress, settings, and unrelated files are kept. If the game build or its original backup cannot be verified, the installer stops and tells you what to do.
+Fourteen looks that are built differently, not just recoloured. Each one has its own navigation, panels, lettering and layout.
 
-After this update, Settings > Repair app downloads the latest verified release and runs the full repair again, even if you are already on the latest version. Older releases need this update once to receive that repair button.
+The session page now shows what is really happening: whether Bongo Cat is connected, the next chest countdown, and when a repair is needed. The cat keeps the beat while beats are landing.
 
-Support Triniidadii now opens the YouTube channel.
+Settings has a Connection and repair card with the game, bridge and install details in one place.
 
-Thank you Mitsu for helping track this down.
+## Fixed
+
+Long sessions could lose the connection to Bongo Cat when the app and the game touched the same status file at the same moment. Reading and writing those files is now safe for both sides.
+
+The app no longer scans every window on your desktop many times a second while Beat spam is on.
+
+Repair never replaces a newer app with an older release.
+
+Exported logs now include connection details and hide your Windows account name.
+
+The uninstaller asks you to close Bongo Cat instead of closing it for you, and removes only the files AUTO BONGO installed.
+
+## Install
+
+1. Close Bongo Cat and AUTO BONGO.
+2. Extract the ZIP into a new folder.
+3. Run Install AUTO BONGO V2.bat and approve the administrator prompt.
+4. Wait for the installation complete message, then open Bongo Cat and AUTO BONGO.
+
+Your progress, settings and game saves are kept.

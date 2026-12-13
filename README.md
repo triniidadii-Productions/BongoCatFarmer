@@ -1,14 +1,14 @@
 <p align="center"><img src="assets/auto-bongo-v2-icon.png" width="180" alt="AUTO BONGO"></p>
 
-# AUTO BONGO 2.1.3
+# AUTO BONGO 2.2.0
 
 Triniidadii Productions
 
-**MY APP WON'T WORK recovery update**
+**A fresh look and a steadier connection**
 
-**Do not download 2.1.3 if either 2.1.1 or 2.1.2 fixed your app.** This release is for people who still cannot use AUTO BONGO.
+Bongo Cat's December 11 update removed the game bridge. Install 2.2.0 to reconnect.
 
-**[Download the recovery release](../../releases/latest)**
+**[Download the latest release](../../releases/latest)**
 
 Auto-Skin Exchanger, Battle Pass Auto-Claim and fresh Studio visuals. Automation runs inside Bongo Cat through its game bridge. No virtual controller fallback or automated Windows keyboard and mouse input.
 
@@ -17,7 +17,7 @@ Shoutout Lukas_Why for suggesting the new auto collection systems. Thank you Bot
 ## Install or update
 
 1. Close Bongo Cat and AUTO BONGO.
-2. Download `AUTO-BONGO-V2.1.3-Windows-x64.zip` and extract it into a new folder.
+2. Download `AUTO-BONGO-V2.2.0-Windows-x64.zip` and extract it into a new folder.
 3. Read `README.txt`, then run `Install AUTO BONGO V2.bat`.
 4. Approve installation and open Bongo Cat and AUTO BONGO.
 
@@ -27,19 +27,19 @@ Requires Windows 10 or 11, Steam and Bongo Cat. The installer verifies package h
 
 Beat automation, chest collection and equipped reusable emotes use the Bongo Cat bridge. A missing bridge pauses automation and shows installation instructions. After a game update, close both apps and rerun the current full installer. Launching the EXE alone cannot restore the bridge.
 
-Studio includes 14 distinct looks, collectible cosmetics, full and compact layouts, local share cards and opt in Spotify desktop listening rewards. Paused and skipped audio does not earn listening credit. Cosmetics belong to AUTO BONGO, not the game's inventory. Sharing rewards card creation, not verified referrals.
+Studio includes 14 looks, each with its own navigation, panels, lettering and layout, collectible cosmetics, full and compact layouts, local share cards and opt in Spotify desktop listening rewards. Paused and skipped audio does not earn listening credit. Cosmetics belong to AUTO BONGO, not the game's inventory. Sharing rewards card creation, not verified referrals.
 
 The window follows normal Windows taskbar and stacking behavior. Keyboard shortcuts work while AUTO BONGO is focused, leaving other applications' keys available.
 
 Auto-Skin Exchanger keeps one of every skin and protects seasonal, event, collaboration, equipped and favorited items. Two copies supply one eligible spare. The game requires 10 eligible spares of matching quality per exchange. Battle Pass Auto-Claim collects earned rewards from owned passes without purchases. Both controls start off each launch under Inventory & Paw Pass.
 
-After installing 2.1.3, Settings > Repair app downloads the latest verified release and reinstalls the app and bridge, even if you already have the latest version. Close Bongo Cat when the installer asks. Your progress and settings are kept.
+Settings > Connection and repair shows the game, bridge and install details. Repair app downloads the latest verified release and reinstalls the app and bridge. It never replaces a newer app with an older release. Close Bongo Cat when the installer asks. Your progress and settings are kept.
 
 Support Triniidadii opens the YouTube channel.
 
 ## Help
 
-Use Export logs to create diagnostics, review them for personal details and send them with reproduction steps through [Discord](https://discord.gg/VGsZUDsrj9). Exporting does not send files automatically.
+Use Export logs to create diagnostics. Your Windows account name is masked. Then review them for personal details and send them with reproduction steps through [Discord](https://discord.gg/VGsZUDsrj9). Exporting does not send files automatically.
 
 [Installation and troubleshooting guide](STEAM_GUIDE.md). [Steam Community guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3759650867).
 
