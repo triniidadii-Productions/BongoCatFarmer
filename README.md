@@ -10,7 +10,9 @@ Bongo Cat's December 11 update removed the game bridge. Install 2.2.0 to reconne
 
 **[Download the latest release](../../releases/latest)**
 
-Auto-Skin Exchanger, Battle Pass Auto-Claim and fresh Studio visuals. Automation runs inside Bongo Cat through its game bridge. No virtual controller fallback or automated Windows keyboard and mouse input.
+<p align="center"><img src="assets/screenshots/v220-home.png" width="760" alt="AUTO BONGO 2.2.0 Home screen in demo preview"></p>
+
+A redesigned app with a 3D cat on a lit stage, 21 themes with moving backgrounds, Auto-Skin Exchanger and Battle Pass Auto-Claim. Automation runs inside Bongo Cat through its game bridge. No virtual controller fallback or automated Windows keyboard and mouse input.
 
 Shoutout Lukas_Why for suggesting the new auto collection systems. Thank you Botani for reporting the update issue and daclumsyasian for testing the interface.
 
@@ -27,19 +29,21 @@ Requires Windows 10 or 11, Steam and Bongo Cat. The installer verifies package h
 
 Beat automation, chest collection and equipped reusable emotes use the Bongo Cat bridge. A missing bridge pauses automation and shows installation instructions. After a game update, close both apps and rerun the current full installer. Launching the EXE alone cannot restore the bridge.
 
-Studio includes 14 looks, each with its own navigation, panels, lettering and layout, collectible cosmetics, full and compact layouts, local share cards and opt in Spotify desktop listening rewards. Paused and skipped audio does not earn listening credit. Cosmetics belong to AUTO BONGO, not the game's inventory. Sharing rewards card creation, not verified referrals.
+Four simple tabs: Home, Customize, Rewards and Settings. Press Start on Home to turn on beats and chests. Customize has 21 themes with moving backgrounds, a theme maker and cat colours. Rewards shows what you can unlock from activity AUTO BONGO can confirm, including opt in Spotify desktop listening. Paused and skipped audio does not count. Unlocks are AUTO BONGO cosmetics, not game items. Sharing rewards card creation, not verified referrals.
+
+Animation stops when the app is minimized, in Mini or behind a fullscreen game. Automation keeps running. Settings has interface size, high contrast, reduced motion and a short welcome guide.
 
 The window follows normal Windows taskbar and stacking behavior. Keyboard shortcuts work while AUTO BONGO is focused, leaving other applications' keys available.
 
 Auto-Skin Exchanger keeps one of every skin and protects seasonal, event, collaboration, equipped and favorited items. Two copies supply one eligible spare. The game requires 10 eligible spares of matching quality per exchange. Battle Pass Auto-Claim collects earned rewards from owned passes without purchases. Both controls start off each launch under Inventory & Paw Pass.
 
-Settings > Connection and repair shows the game, bridge and install details. Repair app downloads the latest verified release and reinstalls the app and bridge. It never replaces a newer app with an older release. Close Bongo Cat when the installer asks. Your progress and settings are kept.
+Settings shows the game, bridge and install details. Repair app downloads the latest verified release and reinstalls the app and bridge. It never replaces a newer app with an older release. Close Bongo Cat when the installer asks. Your progress and settings are kept.
 
 Support Triniidadii opens the YouTube channel.
 
 ## Help
 
-Use Export logs to create diagnostics. Your Windows account name is masked. Then review them for personal details and send them with reproduction steps through [Discord](https://discord.gg/VGsZUDsrj9). Exporting does not send files automatically.
+In Settings, Save my logs creates diagnostics with your Windows account name masked. Review them for personal details, then send them with reproduction steps through [Discord](https://discord.gg/9UZWP4qYSR). Send a bug report packs the logs and opens Discord for you. Nothing is sent automatically.
 
 [Installation and troubleshooting guide](STEAM_GUIDE.md). [Steam Community guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3759650867).
 
