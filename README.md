@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/auto-bongo-v2-icon.png" width="180" alt="AUTO BONGO"></p>
 
-# AUTO BONGO 2.2.0
+# AUTO BONGO 2.2.1
 
 Triniidadii Productions
 
-**A fresh look and a steadier connection**
+**Bridge repair for the December 23 Bongo Cat update**
 
-Bongo Cat's December 11 update removed the game bridge. Install 2.2.0 to reconnect.
+Seeing **Needs repair** or a Steamworks error? Close Bongo Cat. In AUTO BONGO, open **Settings** and select **Repair app**. Approve the installer, wait for it to finish, then reopen Bongo Cat and press Start. Your settings and progress stay in place.
 
 **[Download the latest release](../../releases/latest)**
 
@@ -19,7 +19,7 @@ Shoutout Lukas_Why for suggesting the new auto collection systems. Thank you Bot
 ## Install or update
 
 1. Close Bongo Cat and AUTO BONGO.
-2. Download `AUTO-BONGO-V2.2.0-Windows-x64.zip` and extract it into a new folder.
+2. Download `AUTO-BONGO-V2.2.1-Windows-x64.zip` and extract it into a new folder.
 3. Read `README.txt`, then run `Install AUTO BONGO V2.bat`.
 4. Approve installation and open Bongo Cat and AUTO BONGO.
 
@@ -27,7 +27,7 @@ Requires Windows 10 or 11, Steam and Bongo Cat. The installer verifies package h
 
 ## What is included
 
-Beat automation, chest collection and equipped reusable emotes use the Bongo Cat bridge. A missing bridge pauses automation and shows installation instructions. After a game update, close both apps and rerun the current full installer. Launching the EXE alone cannot restore the bridge.
+Beat automation, chest collection and equipped reusable emotes use the Bongo Cat bridge. A missing bridge pauses automation. Use Repair app in Settings or follow the full installation steps above to reconnect.
 
 Four simple tabs: Home, Customize, Rewards and Settings. Press Start on Home to turn on beats and chests. Customize has 21 themes with moving backgrounds, a theme maker and cat colours. Rewards shows what you can unlock from activity AUTO BONGO can confirm, including opt in Spotify desktop listening. Paused and skipped audio does not count. Unlocks are AUTO BONGO cosmetics, not game items. Sharing rewards card creation, not verified referrals.
 

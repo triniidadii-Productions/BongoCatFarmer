@@ -1,4 +1,4 @@
-# AUTO BONGO 2.2.0
+# AUTO BONGO 2.2.1
 
 Triniidadii Productions
 
@@ -7,7 +7,7 @@ Triniidadii Productions
 ## Installation
 
 1. Close Bongo Cat and AUTO BONGO.
-2. Download and fully extract `AUTO-BONGO-V2.2.0-Windows-x64.zip`.
+2. Download and fully extract `AUTO-BONGO-V2.2.1-Windows-x64.zip`.
 3. Run `Install AUTO BONGO V2.bat` and approve installation.
 4. Open Bongo Cat and AUTO BONGO, then press Start on the Home tab.
 
@@ -21,7 +21,9 @@ Collection checks both chest shops. Emote automation uses equipped reusable emot
 
 ## After a game update
 
-If the game update removes the bridge, a notice explains that it needs reinstalling. Close both applications and rerun the current full installer. Opening only the EXE does not restore the connection. The old partial repair routine is disabled.
+Version 2.2.1 fixes the Steamworks error after the December 23 Bongo Cat update. If you see **Needs repair**, close Bongo Cat. In AUTO BONGO, open Settings and select **Repair app**. Approve the installer and wait until it finishes. Open Bongo Cat again and press Start. Your settings, themes and progress stay in place.
+
+If a required game file is missing, verify Bongo Cat's installed files in Steam and run Repair app again. If you cannot open AUTO BONGO, use the full ZIP above.
 
 If the current installer reports an unsupported game update, send the error and game version to Triniidadii Productions. Do not repeatedly install an older package.
 
